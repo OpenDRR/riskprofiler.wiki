@@ -34,7 +34,8 @@ Malaika:
 
 Karolina:
   - capacity development is a goal
-    - land use planners - where can this fit into my process?
+    - working on separate but related initiative to co-develop guidelines for community planners to integrate seismic risk information into planning
+    - should discuss how to leverage synergies between these two projects (e.g. access to planners, committee through which to test ideas, etc.)
 
 Jamie:
 - Typical process
