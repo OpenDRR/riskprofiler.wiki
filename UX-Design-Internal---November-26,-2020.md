@@ -45,7 +45,7 @@ Jamie:
 
 ### Relevant links:
 
-* [1) Who's in the Room.pdf](https://github.com/OpenDRR/riskprofiler/blob/master/docs/ux/2020-2021/user-engagement/urbc-2020/1) Who's in the Room.pdf)
+* [Who's in the Room](https://github.com/OpenDRR/riskprofiler/blob/master/docs/ux/2020-2021/user-engagement/urbc-2020/1) Who's in the Room.pdf)
 
 
 ## Action Items
