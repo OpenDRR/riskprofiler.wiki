@@ -45,10 +45,9 @@ Jamie:
 
 ### Relevant links:
 
-* https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/user-engagement/urbc-2020
+* [URBC 2020 Menti Poll Results](https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/user-engagement/urbc-2020)
 
 
 ## Action Items
 
-- Set up follow on meeting to discuss URBC symposium particulars (Joost)
 - Define concentric circles (Murray, Karolina, Malaika, Nicky)
