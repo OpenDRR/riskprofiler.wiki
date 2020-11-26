@@ -13,41 +13,39 @@
 
 ## Minutes
 
-Jamie:
-- What are our key performance metrics?
-- What are our goals (more resilience country etc.)?
-- Build the site as a tool to meet our objectives
-  - site needs to support us a group to reach our KPI’s
+Discussion about URBC 2020 Session Menti Poll Results:
 
-Malaika:
-  - KPI's:
-    - making a neighbourhood risk assessment available online
-    - having another government use our data (min 5)
-    - other hazards
+- **DECISION**: Multi-hazard Threat will be the basis of the UX
 
-Karolina:
-  - capacity development is a goal
-    - working on separate but related initiative to co-develop guidelines for community planners to integrate seismic risk information into planning
-    - should discuss how to leverage synergies between these two projects (e.g. access to planners, committee through which to test ideas, etc.)
-
-Jamie:
-- Typical process
-  - user research (done)
-  - wire-framing
-  - design (agile) & look and feel
-  - development
-
-- Need to refine some wireframes prior to going outside
-    - concentric circles approach:
-      - this group first
-        - then collaborators
-            - then external
+- Murray confirms: We have multi-hazard threat data but we only have risk profiles for earthquakes
+- Nicky: we want to demonstrate the value in having risk profiles for the other natural hazard types (e.g. floods)
+- Murray: Note that Public Safety Canada will be holding a series of workshops with their stakeholders on multi-hazard risk
+- Murray: National flood hazard data will soon be hosted on the FGP
+  - Can we consume these services in RiskProfiler?
+- Joost: Do we have a multi-hazard threat score?
+  - Murray: Yes the multi-hazard index is already complete and we can provide it for any region (e.g. Province, economic region, etc.)
+- Joost: Sanity check, were all of the key stakeholder groups sufficiently represented in the URBC Session? 
+  - Murray: Emergency managers were likely unrepresented
+- Jamie:
+  - We have two options for the multi-hazard approach:
+    1. Enter a place-name/location and pan/zoom map to that location
+    2. Start with a National view
+  - We need to explain to users what the difference is between threat and risk. Need to provide some education in the UX.
+- Murray: Experience has shown us that focussing on the negative consequences is not effective
+  - We need to focus on the opportunities instead
+  - Users should be asking "How can I be strategic?" with the information provided
+  - Karolina: agreed, presenting the risk view as an opportunity would be preferable
+  - Murray: we can look at the risk from three lenses:
+    1. Opportunity
+    2. Land-use (types)
+    3. Buildings (types)
 
 ### Relevant links:
 
 * [URBC 2020 Menti Poll Results](https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/user-engagement/urbc-2020)
 
-
 ## Action Items
-
+- Prepare some wireframes for our Dec 3rd meeting (Jamie)
 - Define concentric circles (Murray, Karolina, Malaika, Nicky)
+
+** Next meeting schedule for December 3rd, 2020 **
