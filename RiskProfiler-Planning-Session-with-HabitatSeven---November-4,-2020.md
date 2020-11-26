@@ -1,3 +1,5 @@
+**Date: November 4th, 2020 via Zoom**
+
 ## Participants
 
 - [x] Jamie H.
