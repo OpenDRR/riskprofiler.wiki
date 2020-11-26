@@ -45,10 +45,8 @@ Jamie:
 
 ### Relevant links:
 
-* [Project Overview Deck](https://github.com/OpenDRR/riskprofiler/blob/master/docs/0_RiskProfiler-Kickoff_Nov2020.pptx)
-* [Draft Wireframes](https://github.com/OpenDRR/riskprofiler/blob/master/docs/1_RiskProfiler-wireframes-v2.0.pdf)
-* https://firststreet.org/
-* https://floodfactor.com/
+* [1) Who's in the Room.pdf](https://github.com/OpenDRR/riskprofiler/blob/master/docs/ux/2020-2021/user-engagement/urbc-2020/1) Who's in the Room.pdf)
+
 
 ## Action Items
 
