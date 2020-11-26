@@ -48,4 +48,4 @@ Discussion about URBC 2020 Session Menti Poll Results:
 - Prepare some wireframes for our Dec 3rd meeting (Jamie)
 - Define concentric circles (Murray, Karolina, Malaika, Nicky)
 
-** Next meeting schedule for December 3rd, 2020 **
+**Next meeting schedule for December 3rd, 2020**
