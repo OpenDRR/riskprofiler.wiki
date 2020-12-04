@@ -18,7 +18,7 @@
 
 ### Relevant links:
 
-* [Wireframs](https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2020-12-03)
+* [Wireframes](https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2020-12-03)
 
 ## Action Items
 - Provide feedback on wireframes (Murray, Tiegan, Nicky, Malaika, Sahar, Karolina, Drew, Will, Joost)
