@@ -9,7 +9,7 @@
 - [ ] Karolina P.
 - [x] Drew R.
 - [x] Will C.
-- [ ] Malaika U.
+- [x] Malaika U.
 - [x] Nicky H.
 - [x] Sahar S.
 
