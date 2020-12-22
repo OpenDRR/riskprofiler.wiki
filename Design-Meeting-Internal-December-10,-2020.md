@@ -28,31 +28,27 @@ Discussion:
 Level of detail for user profiles
 - planner would require something like what Murray as provided
 - Jamie: this would be challenging for the Public
+- Tiegan: our planner goal is not the well-resourced cities
+- Malaika: this will be used to understand risk in a jurisdiction/community
+  - We are not providing a workflow for planners
+  - have a tool for a community to support mitigation funding
 
-Tiegan - our planner goal is not the well-resourced cities
-
-Malaika - this will be used to understand risk in a jurisdiction/community
-	- We are not providing a workflow for planners
-	- have a tool for a community to support mitigation funding
-	- 
-
-Sahar
+Sahar:
 - I would expect an overview of risk for my city as a public user
 - Let users drill down to address
 
-Tiegan - general public, like temblor what is the risk to my asset and myself
-	- Sahar: absolutely
-	- Tiegan: smart phone in less than a minute
-	- Malaika: we need to be able to portray the risk in a way that makes sense to them
-	- Jamie: most people are interested in how things affect them - “what’s my risk”
-		- probably not too interested in neighbours risk
+Tiegan: general public, like temblor what is the risk to my asset and myself
+  - Sahar: absolutely
+  - Tiegan: smart phone in less than a minute
+  - Malaika: we need to be able to portray the risk in a way that makes sense to them
+  - Jamie: most people are interested in how things affect them - “what’s my risk”
+    - probably not too interested in neighbours risk
 
-Decision:
+**Decision:**
 
-- we will support plan-agers and public
+- we will support plann-agers (planers & emergency managers) AND public
 
 Jamie:
-
 - will do “address” and “muni” views
 - national scale will be accessed through “by hazard”
 
