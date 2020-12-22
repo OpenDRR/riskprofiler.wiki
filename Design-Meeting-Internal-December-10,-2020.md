@@ -46,7 +46,7 @@ Tiegan: general public, like temblor what is the risk to my asset and myself
 
 **Decision:**
 
-- we will support plann-agers (planers & emergency managers) AND public
+- we will support plann-agers (planners & emergency managers) AND public
 
 Jamie:
 - will do “address” and “muni” views
