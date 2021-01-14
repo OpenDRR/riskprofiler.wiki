@@ -33,7 +33,7 @@ Discussion on threat and risk graphic sections:
 - Murray: what kind of information can we provide for multi-hazard threat (outside of earthquake)?
     - Sahar: just being able to answer “Am I exposed?” Is important and relevant
     - Murray: Most granular is 250m grid spacing
-        - We can say “Are you above or below threshold of damage?”
-        - We can provide the general exposure for the region
+        - We can say “Are you above or below the threshold of damage?”
+        - We can provide general exposure for the region
     - Jamie: good if we can answer “Am I at risk?”
     - Murray: Time slider likely relevant only for regional users
