@@ -24,7 +24,7 @@ Discussion on threat and risk graphic sections:
     - Probability of damage is probably more relevant
     - Murray: based on the damage we can say how likely you are to be injured
         - Estimates of how long before you can go back into the building
-        - Tiegan: we might not want to include the down time, it’s not the strongest part of the model.
+        - Tiegan: we might not want to include the downtime, it’s not the strongest part of the model.
         - Murray: focussing on numbers is probably not ideal for this user, they can drill down if they want to.
             - Am I okay?
             - Am I safe?
