@@ -2,6 +2,7 @@
 
 ## Meeting Minutes
 
+* [UX Design Internal - January 14, 2021](https://github.com/OpenDRR/riskprofiler/wiki/Design-Meeting-Internal-January-14,-2021)
 * [UX Design Internal - January 7, 2021](https://github.com/OpenDRR/riskprofiler/wiki/Design-Meeting-Internal-January-7,-2021)
 * [UX Design Internal - December 17, 2020](https://github.com/OpenDRR/riskprofiler/wiki/Design-Meeting-Internal-December-17,-2020)
 * [UX Design Internal - December 10, 2020](https://github.com/OpenDRR/riskprofiler/wiki/Design-Meeting-Internal-December-10,-2020)
