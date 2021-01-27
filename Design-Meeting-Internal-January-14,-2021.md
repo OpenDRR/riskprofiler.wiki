@@ -20,12 +20,13 @@
 Jamie:
 
 * Depth of data Geospatial is going to be a challenge in the Municipal view
-* Presented some ideas: [https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2021-01-14](https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2021-01-14)
-    * Zoom to muni
-      * Click on SAUID to get to specific more detailed data/information as a slide-out
-          * Generally supported 
-      * Malaika, should we indicate how much of the risk for the muni is attributed to the SAUID
-      * Some discussion about the detailed view and how to ensure that the context (In Muni x) is maintained. 
+* Presented some ideas: 
+  * [https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2021-01-14](https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2021-01-14)
+  * Zoom to muni
+    * Click on SAUID to get to specific more detailed data/information as a slide-out
+      * Generally supported 
+    * Malaika, should we indicate how much of the risk for the muni is attributed to the SAUID
+    * Some discussion about the detailed view and how to ensure that the context (In Muni x) is maintained. 
   * Vanessa: perhaps show the Overall Threat below the other threats in Treat Summary
       * Jamie: we don’t want to presuppose what someone's concern is so we show overall first.
   * Malaika: should the time slider below the muni map include 2020?
