@@ -20,10 +20,7 @@
 Jamie:
 
 * Depth of data Geospatial is going to be a challenge in the Municipal view
-* Presented some ideas:
-
-* <img src="https://github.com/OpenDRR/riskprofiler/blob/master/docs/ux/2020-2021/wireframes/2021-01-14/Screen%20Shot%202021-01-14.png" width="400"/>
-
+* Presented some ideas: [https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2021-01-14](https://github.com/OpenDRR/riskprofiler/tree/master/docs/ux/2020-2021/wireframes/2021-01-14)
     * Zoom to muni
       * Click on SAUID to get to specific more detailed data/information as a slide-out
           * Generally supported 
