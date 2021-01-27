@@ -51,7 +51,6 @@ Closing comments:
 I really like the comparison with other municipalities.
 
 Sahar Safaie to Everyone (9:55 AM)
-
 1 out of 3 chances resonates (at least to me). (In brainstorming mode) How about something like: this is higher than the chance of getting each side of a 3 sided dice?
 
 ## Actions
