@@ -44,7 +44,7 @@ Discussion on probability:
 
 Closing comments:
 
-* Murray: we can probably take most of the metrics that are in the by address view to the municiple view
+* Murray: we can probably take most of the metrics that are in the by address view to the municipal view
 
 ### Chat comments
 
