@@ -52,7 +52,7 @@ Review Municipal View Wireframes
     * Philip: could be useful
         * Jamie: let's keep it for now then, we can remove it later
 
-### Chat notes:
+Chat notes:
 
 08:38:43 From Malaika Ulmi to Everyone: Instead of "settlement characteristics", should it be "municipal characteristics"?
 
