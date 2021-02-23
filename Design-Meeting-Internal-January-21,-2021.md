@@ -74,21 +74,21 @@ Review of Muni View:
 
 Chat Notes: 
 
-Karolina Pol to Everyone (8:43 AM)
+Karolina P. to Everyone (8:43 AM)\
 22 census blocks in CoV. Not sure about the more disaggregated units.
 
-Sahar Safaie to Everyone (8:49 AM)
-Yes, would have been great to have the data by census areas which are basically neighborhoods and the municipalities use those for their all they do.
+Sahar S. to Everyone (8:49 AM)\
+Yes, would have been great to have the data by census areas which are basically neighbourhoods and the municipalities use those for all they do.
 Each census area consists of many Dissemination areas (the resolution of hazard/risk data).
 
-Karolina Pol to Everyone (8:59 AM)
+Karolina P. to Everyone (8:59 AM)\
 I imagine the website will have the functionality to show the data (i.e. risk level) by census area, no? This will be important for local government decision-makers.
 
-Malaika Ulmi to Everyone (9:03 AM)
+Malaika U. to Everyone (9:03 AM)\
 Yes, and we have the "by address" that is DA. And then municipality, but do we need to be able to display the Census Area as well?
 
-Sahar Safaie to Everyone (9:03 AM)
+Sahar S. to Everyone (9:03 AM)\
 It's more of a question for Murray and Tiegan if they can aggregate by CA, which I know is possible but it's extra work.
 
-Malaika Ulmi to Everyone (9:59 AM)
+Malaika U. to Everyone (9:59 AM)\
 Thanks! I've got to go to my next meeting!
