@@ -54,27 +54,27 @@ Jamie:
 
 ## Chat Notes
 
-**From Malaika Ulmi to Everyone: (9:09 AM)**\
+From Malaika U.to Everyone: (9:09 AM)\
  I like the postal code header, rather than census division which I don't think people relate to. 
 
-**From Sahar Safaie to Everyone: (9:15 AM)**\
-In high density urban zone the census divisions are small and the whole population would be exposed to the hazards that are not very localized (EQ, Cyclone, flood). 
+From Sahar S. to Everyone: (9:15 AM)\
+In high-density urban zone, the census divisions are small and the whole population would be exposed to hazards that are not very localized (EQ, Cyclone, flood). 
 
-**From Sahar Safaie to Everyone: (9:32 AM)**\
+From Sahar S. to Everyone: (9:32 AM)\
 file://Bitmap-report-East-Village-201908-Web.pdf
- This is my dream “risk profile” I think this example of a profile talks both to audience but also very useful for a planner 
+ This is my dream “risk profile” I think this example of a profile talks both to the audience but also very useful for a planner 
 
-**From Malaika Ulmi to Everyone: (9:36 AM)**\
+From Malaika U. to Everyone: (9:36 AM)\
  Sahar, I don't see that as a risk profile, but a community profile. Is there another section on risk? 
 
-**From Sahar Safaie to Everyone: (9:36 AM)**\
- Yes, its not :) But imagine this type of format provide all the risk information we know about a city 
+From Sahar S. to Everyone: (9:36 AM)\
+ Yes, it's not :) But imagine this type of format provide all the risk information we know about a city 
 
-**From Tiegan Hobbs to Everyone: (9:47 AM)**\
+From Tiegan H. to Everyone: (9:47 AM)\
  I think we could definitely link to those resources! Like preparedBC, etc. 
 
-**From Sahar Safaie to Everyone: (9:48 AM)**\
- Yes, public would definitely expect that. 
+From Sahar S. to Everyone: (9:48 AM)\
+ Yes, the public would definitely expect that. 
 
-**From Tiegan Hobbs to Everyone: (10:03 AM)**\
+From Tiegan H. to Everyone: (10:03 AM)\
  temblor.net
