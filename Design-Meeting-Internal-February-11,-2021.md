@@ -40,14 +40,20 @@
 
 Chat notes:
 
-08:41:05 From Malaika U. to Everyone: I see it as imperative to include the earthquake scenarios.
+08:41:05 From Malaika U. to Everyone:\
+I see it as imperative to include the earthquake scenarios.
 
-09:15:33 From Sahar S. to Everyone: Good morning all. Apologies, with school drop off I can’t make it earlier. But glad to catch part of the discussion.
+09:15:33 From Sahar S. to Everyone:\
+Good morning all. Apologies, with school drop off I can’t make it earlier. But glad to catch part of the discussion.
 
-09:45:33 From Murray J. to Everyone: What if the map stays put and you bring in the charts in the lower left?
+09:45:33 From Murray J. to Everyone:\
+What if the map stays put and you bring in the charts in the lower left?
 
-09:46:44 From Tiegan H. to Everyone: I like what Murray has here, to combine the two ideas. Also would like to think about how the scenario catalogue will interact with this.
+09:46:44 From Tiegan H. to Everyone:\
+I like what Murray has here, to combine the two ideas. Also would like to think about how the scenario catalogue will interact with this.
 
-09:47:25 From Malaika U. to Everyone: Yes. Can scenario locations be layered on top of the earthquake risk map at every scale?
+09:47:25 From Malaika U. to Everyone:\
+Yes. Can scenario locations be layered on top of the earthquake risk map at every scale?
 
-09:52:41 From Tiegan H. to Everyone: I’m picturing that they would go on the map if you select it under ‘which hazard’, and then you’d just have one more element to select (which scenario)
+09:52:41 From Tiegan H. to Everyone:\
+I’m picturing that they would go on the map if you select it under ‘which hazard’, and then you’d just have one more element to select (which scenario)
