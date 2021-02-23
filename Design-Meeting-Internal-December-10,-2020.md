@@ -54,7 +54,7 @@ Jamie:
 
 ## Chat Notes
 
-From Malaika U.to Everyone: (9:09 AM)\
+From Malaika U. to Everyone: (9:09 AM)\
  I like the postal code header, rather than census division which I don't think people relate to. 
 
 From Sahar S. to Everyone: (9:15 AM)\
