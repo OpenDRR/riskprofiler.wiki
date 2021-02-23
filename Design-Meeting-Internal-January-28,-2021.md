@@ -54,8 +54,11 @@ Review Municipal View Wireframes
 
 Chat notes:
 
-08:38:43 From Malaika Ulmi to Everyone: Instead of "settlement characteristics", should it be "municipal characteristics"?
+08:38:43 From Malaika U. to Everyone:\
+Instead of "settlement characteristics", should it be "municipal characteristics"?
 
-08:46:25 From Murray Journeay to Everyone: an interesting example of how we could allow folks to view the hazard threat and risk information through different lenses or themes: https://storymaps.arcgis.com/stories/b390728f6d6f43c8bfcddf0b9e4dbbc4
+08:46:25 From Murray J. to Everyone:\
+an interesting example of how we could allow folks to view the hazard threat and risk information through different lenses or themes: https://storymaps.arcgis.com/stories/b390728f6d6f43c8bfcddf0b9e4dbbc4
 
-09:43:55 From Malaika Ulmi to Everyone: For the hazard category, for earthquakes, could we have dashboards along the lines of: financial risk; social vulnerability; health impacts; and, structural vulnerability? Do those categories make sense for deep dives?
+09:43:55 From Malaika U. to Everyone:\
+For the hazard category, for earthquakes, could we have dashboards along the lines of: financial risk; social vulnerability; health impacts; and, structural vulnerability? Do those categories make sense for deep dives?
