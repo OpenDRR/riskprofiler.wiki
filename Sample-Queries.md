@@ -10,7 +10,7 @@ Generate loss curve for a geographic area
    - residential, commercial, etc...
  - annual average loss calculation would be useful (Phil)
    - this is computed in the loss table (Murray)
-   - we can use the PML table (probably maximum loss)
+   - we can use the PML table (probable maximum loss)
    - src_loss table for disaggregating for earthquake type affect on loss
 
 PSRA:
