@@ -3,6 +3,8 @@ Economic query:
 * this has been done in Excel by Murray
 Generate loss curve for a geographic area
  - spatial visualization of loss ratio (point centroids for density grid, or choropleth)
+  - bivariate maps better (3x3 matrix) - bins are already defined for exposure
+    - could use social vulnerability score as well which would show who is exposed
  - has aggregation (not spatial)
  - disaggregate results by category
    - residential, commercial, etc...
