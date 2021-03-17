@@ -1,8 +1,14 @@
 Economic query: 
-* this has been done in Excel
-Generate loss curve for geographic area
+* connection between seismic risk and scenario risk
+* this has been done in Excel by Murray
+Generate loss curve for a geographic area
  - has aggregation (not spatial)
- - disaggregate results
+ - disaggregate results by category
+   - residential, commercial, etc...
+ - annual average loss calculation would be useful (Phil)
+   - this is computed in the loss table (Murray)
+   - we can use the PML table (probably maximum loss)
+   - src_loss table for disaggregating for earthquake type affect on loss
 
 PSRA:
 show me areas that are the highest hit
