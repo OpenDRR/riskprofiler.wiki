@@ -17,6 +17,7 @@
 Should be available at SAUID (~postal code sized), aggregated to CSDUID (~municipality). Note that 'b0' indicates baseline conditions. Retrofitted conditions ('r1') will have different service endpoints.
 
 - [ ] sH_PGA - Peak Ground Acceleration, in units of g
+- [ ] sH_MMI - Modified Mercalli Index
 - [ ] sDt_None_b0 - Number of buildings with no damage
 - [ ] sDtr_None_b0 - Fraction of buildings in area with no damage
 - [ ] sDt_Slight_b0 - Number of buildings in the 'slight' damage state
