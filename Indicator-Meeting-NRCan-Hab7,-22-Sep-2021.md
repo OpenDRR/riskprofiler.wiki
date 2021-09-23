@@ -70,3 +70,8 @@ Should be available at SAUID (~postal code sized) and aggregated to CSDUID (~mun
 
 ### 9 total
 
+## Accessing the Data
+
+The datasets are available via REST and OGC API's.
+
+[RiskPofiler Data Access Endpoints](https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Data-Access)
