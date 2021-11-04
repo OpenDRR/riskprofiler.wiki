@@ -35,3 +35,15 @@ Repository: https://github.com/OpenDRR/earthquake-scenarios
 
 ## IDM7p1_Sidney
 
+* [GPKG (Building Aggregation)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_shakemap.zip)
+* [OGC API - Features (Building Aggregation)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_b?lang=en_US)
+* [OGC API - Features (Settlement Area)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_s?lang=en_US)
+* [OGC API - Features (Census Subdivision)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_csd?lang=en_US)
+* [OGC API - Features (Shake Map)](#) COMING SOON
+* [Elasticsearch (Building Aggregation)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_b)
+* [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_s)
+* [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_csd)
+* [Elasticsearch (Shake Map)](#) COMING SOON
