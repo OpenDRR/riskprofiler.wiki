@@ -15,7 +15,7 @@ Repository: https://github.com/OpenDRR/earthquake-scenarios
 * [Elasticsearch (Building Aggregation)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_b)
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_csd)
-* [Elasticsearch (Shake Map)](#) COMING SOON
+* [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_shakemap)
 
 ## ACM7p3_LeechRiverFullFault
 
@@ -30,7 +30,7 @@ Repository: https://github.com/OpenDRR/earthquake-scenarios
 * [Elasticsearch (Building Aggregation)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p3_leechriverfullfault_indicators_b)
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p3_leechriverfullfault_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_acm7p3_leechriverfullfault_indicators_csd)
-* [Elasticsearch (Shake Map)](#) COMING SOON
+* [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_acm7p3_leechriverfullfault_shakemap)
 
 
 ## IDM7p1_Sidney
@@ -46,4 +46,4 @@ Repository: https://github.com/OpenDRR/earthquake-scenarios
 * [Elasticsearch (Building Aggregation)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_b)
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_csd)
-* [Elasticsearch (Shake Map)](#) COMING SOON
+* [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_shakemap)
