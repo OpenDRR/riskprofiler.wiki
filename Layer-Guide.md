@@ -1,8 +1,8 @@
 ## Layer Guide
 - *Last updated November 29th, 2021*
 - Page will be updated as layers/indexes/indicator are updated
-- Layer/indexes based on https://api.stage.riskprofiler.ca/_cat/indices/
-- Indicators to be displayed based on meeting notes https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021
+- Layer/indexes based on current [riskprofiler Indexes](https://api.stage.riskprofiler.ca/_cat/indices/)
+- Indicators to be displayed based on meeting notes from [Sept 22, 2021](https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021)
 
 ### Earthquake Scenarios (DSRA)
 ---
