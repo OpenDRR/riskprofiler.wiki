@@ -4,10 +4,10 @@ Repository: https://github.com/OpenDRR/earthquake-scenarios
 
 ## SIM9p0_CascadiaInterfaceBestFault
 
-* [GPKG (Building Aggregation)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_sim9p0_cascadiainterfacebestfault_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_sim9p0_cascadiainterfacebestfault_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_csd?lang=en_US)
@@ -19,10 +19,10 @@ Repository: https://github.com/OpenDRR/earthquake-scenarios
 
 ## ACM7p3_LeechRiverFullFault
 
-* [GPKG (Building Aggregation)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_acm7p3_leechriverfullfault_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_acm7p3_leechriverfullfault_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_acm7p3_leechriverfullfault_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_acm7p3_leechriverfullfault_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_acm7p3_leechriverfullfault_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_acm7p3_leechriverfullfault_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_acm7p3_leechriverfullfault_indicators_csd?lang=en_US)
@@ -35,10 +35,10 @@ Repository: https://github.com/OpenDRR/earthquake-scenarios
 
 ## IDM7p1_Sidney
 
-* [GPKG (Building Aggregation)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/DamonU2/earthquake-scenarios/raw/gh-pages/FINISHED/geopackages/dsra_idm7p1_sidney_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.stage.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_csd?lang=en_US)
