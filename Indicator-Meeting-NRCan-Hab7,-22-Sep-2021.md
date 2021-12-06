@@ -76,4 +76,4 @@ Should be available at SAUID (~postal code sized) and aggregated to CSDUID (~mun
 
 The datasets are available via REST and OGC API's.
 
-[RiskPofiler Data Access Endpoints](https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Data-Access)
+[RiskPofiler Data Access Endpoints](https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Data-Access-API's)
