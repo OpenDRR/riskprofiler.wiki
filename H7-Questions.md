@@ -1,4 +1,5 @@
-Scenarios page
+# Scenarios page
+
 **1. How do we get the markers?**
 
    From the API's: https://api.stage.riskprofiler.ca and/or https://geo-api.stage.riskprofiler.ca
@@ -17,7 +18,8 @@ Scenarios page
 
 **5. How do we account for the retrofit on/off toggle?**
 
-Risks page
+# Risks page
+
 1. What are the different indicators and where does their data come from to populate the choropleths?
 2. Where does the data come from to rank every shape on the map?
 3. Where do we get the data for the probability charts on the shape detail screen?
