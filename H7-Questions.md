@@ -1,3 +1,6 @@
+# General Comment 
+**For both deterministic (scenarios) and probabilistic pages, the list of indicators that should be provided on RiskProfiler is [here](https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021#new-ones) and the description of data available to pull through the APIs is [here](https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide).**
+
 # Scenarios page
 
 **1. How do we get the markers?**
@@ -12,9 +15,7 @@
 
    See: https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_attributes_en.xlsx
 
-   _TH note: I think indicators is our word for what you're calling markers. Basically, they're the variables we are measuring/modelling. Number of deaths, for example, would be an indicator. The indicators themselves don't change between scenarios but the values of them do. The map changes somewhat because some variables are points in a grid and some are aggregated up to census geometry polygons. Also as the values change, the colors and legends will change, of course.
-
-    For record keeping: the list of indicators that should be provided on RiskProfiler is [here](https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021#new-ones) and the description of data available to pull through the APIs is [here](https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide)._
+   _TH note: I think indicators is our word for what you're calling markers. Basically, they're the variables we are measuring/modelling. Number of deaths, for example, would be an indicator. The indicators themselves don't change between scenarios but the values of them do. The map changes somewhat because some variables are points in a grid and some are aggregated up to census geometry polygons. Also as the values change, the colors and legends will change, of course._
 
 **4. Where do we get the data to populate the charts?**
 
