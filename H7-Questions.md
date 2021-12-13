@@ -36,7 +36,7 @@
   - References for indicator lists:
     - https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021
     - https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide
-  - May need to revisit UX to account for 'sub-indicators'
+  - May need to revisit UX to account for 'sub-indicators' i.e. Building Damage slight/moderate/extensive/complete
 - Load chart data for the default indicator (Shake map)
   - **Data source**: API - `opendrr_dsra_{scenario}_shakemap`
 
@@ -68,6 +68,16 @@
 
 - Update data layer
   - **Data source**: use same API call, swap `_b0` (baseline) with `_r1` (retrofit) - sample?
+
+### d. Zoom map within scenario detail
+
+#### Sidebar
+
+- Update available indicators?
+
+#### Map
+
+- Update shape aggregation?
 
 ## Misc. Questions
 
