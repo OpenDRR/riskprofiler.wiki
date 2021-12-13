@@ -1,3 +1,80 @@
+# Scenarios
+
+## 1. Initial View
+
+#### Sidebar
+
+- Show full scenario list
+  - **Data source**: WP - pulled from WP posts (name, magnitude, description etc.)
+
+#### Map
+
+- Place scenario epicentre markers
+  - **Data source**: WP - coords pulled from posts to place markers
+
+## 2. Select a scenario
+
+#### Sidebar
+
+- Highlight item, show 'Explore' button (UX only)
+
+#### Map
+
+- Display scenario boundary shape
+  - **Data source**: API - sample?
+
+## 3. Explore Scenario
+
+### a. Default view
+
+#### Sidebar
+
+- Populate description/metadata for the selected scenario
+  - **Data source**: WP
+- List of indicators
+  - **Data source**: List itself _does not_ change per scenario - hardcoded?
+  - References for indicator lists:
+    - https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021
+    - https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide
+  - May need to revisit UX to account for 'sub-indicators'
+- Load chart data for the default indicator (Shake map)
+  - **Data source**: API - `opendrr_dsra_{scenario}_shakemap`
+
+#### Map
+
+- Get shake map layer data
+  - **Data source**: API - sample: `https://geo-api.stage.riskprofiler.ca/collections/[scenario]/items?[params]`
+
+### b. Change indicator
+
+#### Sidebar
+
+- Expand accordion and load new chart data
+  - **Data source**: API - sample?
+
+#### Map
+
+- Load new layer
+  - **Data source**: API - sample: `https://geo-api.stage.riskprofiler.ca/collections/[scenario]/items?[params]`
+
+### c. Toggle Retrofit
+
+#### Sidebar
+
+- Update chart(s)
+  - **Data source**: use same API call, swap `_b0` (baseline) with `_r1` (retrofit) - sample?
+
+#### Map
+
+- Update data layer
+  - **Data source**: use same API call, swap `_b0` (baseline) with `_r1` (retrofit) - sample?
+
+## Misc. Questions
+
+- Do we need to enable/disable the Retrofit toggle based on indicator, or is it just the shake map where it's not applicable?
+
+***
+
 # General Comment 
 **For both deterministic (scenarios) and probabilistic pages, the list of indicators that should be provided on RiskProfiler is [here](https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021#new-ones) and the description of data available to pull through the APIs is [here](https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide).**
 
