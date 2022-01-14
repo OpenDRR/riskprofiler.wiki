@@ -133,12 +133,12 @@ ___
  - ```opendrr_psra_indicators_csd```
     - indicators aggregated to census subdivision level, polygon geometry
     - same indicators as settled areas
- - ```opendrr_psra_src_loss``` - *check with Tiegan on indicators to be displayed*
- - ```opendrr_psra_agg_loss_fsa```
- - ```opendrr_psra_expected_loss_fsa```
+ - ```opendrr_psra_src_loss``` - *check with Tiegan if any indicators to be displayed from this layer*
+ - ```opendrr_psra_agg_loss_fsa```- *check with Tiegan if any indicators to be displayed from this layer*
+ - ```opendrr_psra_expected_loss_fsa```- *check with Tiegan if any indicators to be displayed from this layer*
   - ~~opendrr_psra_uhs~~ *N/A*
 - ~~opendrr_psra_uhs~~ *N/A*
-- ~~opendrr_psra_hamps~~ *N/A*
+- ~~opendrr_psra_hmaps~~ *N/A*
 
 ### Hexgrid
 ---
