@@ -1,12 +1,14 @@
 ## Layer Guide
-- *Last updated November 30th, 2021*
+- *Last updated January 13th, 2022*
 - Page will be updated as layers/indexes/indicator are updated
 - Layer/indexes based on current [riskprofiler Indexes](https://api.stage.riskprofiler.ca/_cat/indices/)
 - Indicators to be displayed based on meeting notes from [Sept 22, 2021](https://github.com/OpenDRR/riskprofiler/wiki/Indicator-Meeting-NRCan-Hab7,-22-Sep-2021)
 
+
 ### Earthquake Scenarios (DSRA)
 ---
 - All DSRA scenarios follow  ```opendrr_dsra_{scenario}_*``` format
+- detailed attribute description can be found here (https://github.com/OpenDRR/earthquake-scenarios/blob/master/FINISHED/geopackages/dsra_attributes_en.xlsx)
 - all indicators with (b0/r1) have 2 values, b0 = baseline, r1 = retrofit
 - ```opendrr_dsra_{scenario}_indicators_b```
     - building level indicators, point geometry
@@ -97,7 +99,7 @@ ___
 
 **Social Fabric** - *check with Phil on indicators to be displayed*
 - ```opendrr_nhsl_social_fabric_indicators_s```
-    - indicators aggregated to census subdivision level, polygon geometry
+ 	- indicators aggregated to census subdivision level, polygon geometry
 - ```opendrr_nhsl_social_fabric_indicators_hexgrid_5km, 10km, 25km, 50km, 100km```
     - indicators aggregated to hexagon grid ~grid spaces 5km, 10km, 25km, 50km, 100km
 
@@ -107,29 +109,36 @@ ___
 - All PSRA layers follow ```opendrr_psra_*``` format
 - all indicators with (b0/r1) have 2 values, b0 = baseline, r1 = retrofit
 - ```opendrr_psra_indicators_b```
-    - ~~pH_MMI7~~, *N/A*
-    - eAAL_Asset (b0,r1)
-    - eAALr_Asset (b0,r1)
-    - eC_Fatality (b0,r1)
-    - eCr_Fatality (b0,r1)
-    - eD_Complete (b0,r1)
-    - eD_Extensive (b0,r1)
-    - ~~eD_Prob1Collapse~~, *N/A*
-    - ~~eqri_abs_score (b0/r1)~~, *N/A at building level*
+	- building level indicators, point geometry
+		- ~~pH_MMI7~~, *N/A*
+		- eAAL_Asset (b0,r1)
+ 		- eAALr_Asset (b0,r1)
+ 		- eC_Fatality (b0,r1)
+		-  eCr_Fatality (b0,r1)
+ 		- eD_Complete (b0,r1)
+ 		- eD_Extensive (b0,r1)
+ 		- eD_Fail_Collapse (b0,r1)
 - ```opendrr_psra_indicators_s```
-    - ~~pH_MMI7~~, *N/A*
-    - eAAtL_Asset (b0,r1)
-    - eAALm_Asset (b0,r1)
-    - eC_Fatality (b0,r1)
-    - eCr_Fatality (b0,r1)
-    - eDt_Complete (b0,r1)
-    - eDt_Extensive (b0,r1)
-    - ~~eD_Prob1Collapse~~, *N/A*
-    - ~~eqri_abs_score (b0/r1)~~, *N/A at building level*
+	 - indicators aggregated to settled area, polygon geometry
+    	- ~~pH_MMI7~~, *N/A*
+    	- eAAtL_Asset (b0,r1)
+    	- eAALm_Asset (b0,r1)
+    	- eC_Fatality (b0,r1)
+    	- eCr_Fatality (b0,r1)
+    	- eDt_Complete (b0,r1)
+    	- eDt_Extensive (b0,r1)
+ 		- eD_Fail_Collapse (b0,r1)
+ 		- eqri_abs_score (b0,r1)
+ 		- eqri_abs_rank (b0,r1)
+ - ```opendrr_psra_indicators_csd```
+    - indicators aggregated to census subdivision level, polygon geometry
+    - same indicators as settled areas
  - ```opendrr_psra_src_loss``` - *check with Tiegan on indicators to be displayed*
- - ~~opendrr_psra_uhs~~
-- ~~opendrr_psra_uhs~~
-- ~~opendrr_psra_hamps~~
+ - ```opendrr_psra_agg_loss_fsa```
+ - ```opendrr_psra_expected_loss_fsa```
+  - ~~opendrr_psra_uhs~~ *N/A*
+- ~~opendrr_psra_uhs~~ *N/A*
+- ~~opendrr_psra_hamps~~ *N/A*
 
 ### Hexgrid
 ---
