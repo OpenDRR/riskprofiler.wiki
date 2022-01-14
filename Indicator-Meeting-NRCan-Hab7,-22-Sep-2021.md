@@ -66,9 +66,9 @@ Should be available at SAUID (~postal code sized) and aggregated to CSDUID (~mun
 - [ ] eDt_Extensive - number of extensively damage (yellow tagged) buildings in 50 yr horizon
 
 ### NEW ONES
-- [ ] eD_Prob1Collapse - Calculate the probability of collapse at building level using eDtr_Collapse. If greater than 0.01, report the number of buildings.
-- [ ] eqri_abs_score_b0 - Disaster Risk Index - will need to do a hover over here to help people contextualize/understand this abstract figure.
-- [ ] *eqri_percentilerank_b0 - Disaster Risk Index, ranked and presented as binned percentiles. @plesueur championing this.*
+- [ ] eD_Fail_Collapse - Calculate the probability of collapse at building level using eDtr_Collapse. If greater than 0.01, report the number of buildings.
+- [ ] eqri_abs_score - Disaster Risk Index - will need to do a hover over here to help people contextualize/understand this abstract figure.
+- [ ] eqri_abs_rank - Disaster Risk Index, ranked and presented as binned percentiles. @plesueur championing this.*
 
 ### 9 total
 
