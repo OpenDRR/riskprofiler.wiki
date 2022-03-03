@@ -3,6 +3,7 @@
 * Tiegan H.
 * Phil L.
 * Damon U.
+* Anthony F.
 * Drew R.
 * Will C.
 * Joost V.
