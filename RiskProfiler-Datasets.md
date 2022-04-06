@@ -6,6 +6,8 @@ Completed scenarios: https://github.com/OpenDRR/earthquake-scenarios/blob/master
 
 ## SIM9p0_CascadiaInterfaceBestFault
 
+Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213824)
+
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_s.zip)
 * [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd.zip)
@@ -20,6 +22,8 @@ Completed scenarios: https://github.com/OpenDRR/earthquake-scenarios/blob/master
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_shakemap)
 
 ## ACM7p3_LeechRiverFullFault
+
+Extent (-128.4312145637652, 48.30891568624434, -118.0499496202695, 52.14386926906652)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_s.zip)
@@ -37,6 +41,8 @@ Completed scenarios: https://github.com/OpenDRR/earthquake-scenarios/blob/master
 
 ## IDM7p1_Sidney
 
+Extent (-128.1932571619549, 48.30891568624434, -117.77207886844, 52.33305028176196)
+
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_s.zip)
 * [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_csd.zip)
@@ -52,6 +58,8 @@ Completed scenarios: https://github.com/OpenDRR/earthquake-scenarios/blob/master
 
 ## ACM7p0_GeorgiaStraitFault
 
+Extent (-128.4312145637652, 48.30891568624434, -117.8488971573044, 52.9384673469385)
+
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_s.zip)
 * [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_csd.zip)
@@ -66,6 +74,8 @@ Completed scenarios: https://github.com/OpenDRR/earthquake-scenarios/blob/master
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p0_georgiastraitfault_shakemap)
 
 ## SCM7p5_ValDesBois
+
+Extent (-83.68507351241767, 42.50576656719492, -68.22419753341977, 50.42592946883574)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_indicators_s.zip)
