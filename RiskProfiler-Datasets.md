@@ -20,7 +20,7 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_shakemap)
-* [Vector Tiles (EPSG 4326)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexbin_1km/EPSG_4326)
+* [1km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexbin_1km/EPSG_4326)
 
 ## ACM7p3_LeechRiverFullFault
 
