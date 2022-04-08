@@ -20,6 +20,7 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_shakemap)
+* [Vector Tiles (EPSG 4326)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexbin_1km/EPSG_4326)
 
 ## ACM7p3_LeechRiverFullFault
 
@@ -37,7 +38,6 @@ Extent (-128.4312145637652, 48.30891568624434, -118.0499496202695, 52.1438692690
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p3_leechriverfullfault_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_acm7p3_leechriverfullfault_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p3_leechriverfullfault_shakemap)
-
 
 ## IDM7p1_Sidney
 
