@@ -21,6 +21,10 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_sim9p0_cascadiainterfacebestfault_shakemap)
 * [1km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexbin_1km/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Census Subdivision)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd/EPSG_4326)
+* [Features Vector Tiles EPSG_900913 (Census Subdivision)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd/EPSG_900913)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_indicators_s/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_sim9p0_cascadiainterfacebestfault_indicators_s/EPSG_900913)
 
 ## ACM7p3_LeechRiverFullFault
 
@@ -38,6 +42,11 @@ Extent (-128.4312145637652, 48.30891568624434, -118.0499496202695, 52.1438692690
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p3_leechriverfullfault_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_acm7p3_leechriverfullfault_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p3_leechriverfullfault_shakemap)
+* [1km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_acm7p3_leechriverfullfault_shakemap_hexbin_1km/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Census Subdivision)](https://riskprofiler.ca/dsra_acm7p3_leechriverfullfault_indicators_csd/EPSG_4326)
+* [Features Vector Tiles EPSG_900913 (Census Subdivision)](https://riskprofiler.ca/dsra_acm7p3_leechriverfullfault_indicators_csd/EPSG_900913)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_acm7p3_leechriverfullfault_indicators_s/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_acm7p3_leechriverfullfault_indicators_s/EPSG_900913)
 
 ## IDM7p1_Sidney
 
@@ -55,6 +64,11 @@ Extent (-128.1932571619549, 48.30891568624434, -117.77207886844, 52.333050281761
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_idm7p1_sidney_shakemap)
+* [1km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_idm7p1_sidney_shakemap_hexbin_1km/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Census Subdivision)](https://riskprofiler.ca/dsra_idm7p1_sidney_indicators_csd/EPSG_4326)
+* [Features Vector Tiles EPSG_900913 (Census Subdivision)](https://riskprofiler.ca/dsra_idm7p1_sidney_indicators_csd/EPSG_900913)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_idm7p1_sidney_indicators_s/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_idm7p1_sidney_indicators_s/EPSG_900913)
 
 ## ACM7p0_GeorgiaStraitFault
 
@@ -72,6 +86,11 @@ Extent (-128.4312145637652, 48.30891568624434, -117.8488971573044, 52.9384673469
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p0_georgiastraitfault_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p0_georgiastraitfault_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_acm7p0_georgiastraitfault_shakemap)
+* [1km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_acm7p0_georgiastraitfault_shakemap_hexbin_1km/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Census Subdivision)](https://riskprofiler.ca/dsra_acm7p0_georgiastraitfault_indicators_csd/EPSG_4326)
+* [Features Vector Tiles EPSG_900913 (Census Subdivision)](https://riskprofiler.ca/dsra_acm7p0_georgiastraitfault_indicators_csd/EPSG_900913)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_acm7p0_georgiastraitfault_indicators_s/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_acm7p0_georgiastraitfault_indicators_s/EPSG_900913)
 
 ## SCM7p5_ValDesBois
 
@@ -89,3 +108,8 @@ Extent (-83.68507351241767, 42.50576656719492, -68.22419753341977, 50.4259294688
 * [Elasticsearch (Settlement Area)](https://api.stage.riskprofiler.ca/opendrr_dsra_scm7p5_valdesbois_indicators_s)
 * [Elasticsearch (Census Subdivision)](https://api.stage.riskprofiler.ca/opendrr_dsra_scm7p5_valdesbois_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.stage.riskprofiler.ca/opendrr_dsra_scm7p5_valdesbois_shakemap)
+* [1km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_scm7p5_valdesbois_shakemap_hexbin_1km/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Census Subdivision)](https://riskprofiler.ca/dsra_scm7p5_valdesbois_indicators_csd/EPSG_4326)
+* [Features Vector Tiles EPSG_900913 (Census Subdivision)](https://riskprofiler.ca/dsra_scm7p5_valdesbois_indicators_csd/EPSG_900913)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_scm7p5_valdesbois_indicators_s/EPSG_4326)
+* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/dsra_scm7p5_valdesbois_indicators_s/EPSG_900913)
