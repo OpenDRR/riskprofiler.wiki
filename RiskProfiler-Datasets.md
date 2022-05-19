@@ -6,8 +6,8 @@ Completed scenarios: https://github.com/OpenDRR/earthquake-scenarios/blob/master
 
 ## SIM9p0_CascadiaInterfaceBestFault
 
-Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213824)\n
-CSD Extents (-139.0522010412872, 48.30891568684188, -114.05375826483, 60.00006153221153)\n
+Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213824) \
+CSD Extents (-139.0522010412872, 48.30891568684188, -114.05375826483, 60.00006153221153) \
 5km Hexgrid Extents (-133.1973350179999, 48.30891568600003, -114.0332951399999, 58.60107964600007)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
