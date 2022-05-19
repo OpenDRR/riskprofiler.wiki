@@ -31,6 +31,8 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 ## ACM7p3_LeechRiverFullFault
 
 Extent (-128.4312145637652, 48.30891568624434, -118.0499496202695, 52.14386926906652)
+CSD Extents (-129.0949439967106, 48.30891568684188, -117.4908738038378, 53.30903267135562)
+5km Hexgrid Extents (-128.4329230059999, 48.30891568600003, -117.9832969809999, 52.19248866900005)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_s.zip)
@@ -55,6 +57,8 @@ Extent (-128.4312145637652, 48.30891568624434, -118.0499496202695, 52.1438692690
 ## IDM7p1_Sidney
 
 Extent (-128.1932571619549, 48.30891568624434, -117.77207886844, 52.33305028176196)
+CSD Extents (-129.0949439967106, 48.30891568684188, -117.3589501128889, 53.30903267135562)
+5km Hexgrid Extents (-128.2999684579999, 48.30891568600003, -117.7332968649999, 52.36569383100004)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_s.zip)
@@ -79,6 +83,8 @@ Extent (-128.1932571619549, 48.30891568624434, -117.77207886844, 52.333050281761
 ## ACM7p0_GeorgiaStraitFault
 
 Extent (-128.4312145637652, 48.30891568624434, -117.8488971573044, 52.9384673469385)
+CSD Extents (-129.0949439967106, 48.30891568684188, -117.3589501128889, 53.53110877480622)
+5km Hexgrid Extents (-128.7150300029999, 48.30891568600003, -117.7832968879999, 52.97191189600004)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_s.zip)
