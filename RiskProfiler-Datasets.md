@@ -7,6 +7,8 @@ Completed scenarios: https://github.com/OpenDRR/earthquake-scenarios/blob/master
 ## SIM9p0_CascadiaInterfaceBestFault
 
 Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213824)
+CSD Extents (-139.0522010412872, 48.30891568684188, -114.05375826483, 60.00006153221153)
+5km Hexgrid Extents (-133.1973350179999, 48.30891568600003, -114.0332951399999, 58.60107964600007)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_s.zip)
@@ -109,6 +111,8 @@ CSD Extents (-129.0949439967106, 48.30891568684188, -117.3589501128889, 53.53110
 ## SCM7p5_ValDesBois
 
 Extent (-83.68507351241767, 42.50576656719492, -68.22419753341977, 50.42592946883574)
+CSD Extents (-86.54942531485392, 42.47260780141163, -67.44787497495167, 55.00064603767294)
+5km Hexgrid Extents (-83.69994766299999, 42.49299962500003, -67.33327336599994, 51.70174071200006)
 
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_indicators_s.zip)
