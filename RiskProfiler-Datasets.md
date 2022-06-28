@@ -2,10 +2,12 @@
 
 Repository: https://github.com/OpenDRR/canada-srm2
 
-* [Features Vector Tiles EPSG_4326 (Census Subdivision)](https://riskprofiler.ca/psra_indicators_csd/EPSG_4326)
-* [Features Vector Tiles EPSG_900913 (Census Subdivision)](https://riskprofiler.ca/psra_indicators_csd/EPSG_900913)
-* [Features Vector Tiles EPSG_4326 (Settlement Area)](https://riskprofiler.ca/psra_indicators_s/EPSG_4326)
-* [Features Vector Tiles EPSG_900913 (Settlement Area)](https://riskprofiler.ca/psra_indicators_s/EPSG_900913)
+* [Feature Vector Tiles EPSG:4326 (Province/Territory)](https://riskprofiler.ca/psra_canada_expected_loss_500yr/EPSG_4326)
+* [Feature Vector Tiles EPSG:900913 (Province/Territory)](https://riskprofiler.ca/psra_canada_expected_loss_500yr/EPSG_900913)
+* [Features Vector Tiles EPSG:4326 (Census Subdivision)](https://riskprofiler.ca/psra_indicators_csd/EPSG_4326)
+* [Features Vector Tiles EPSG:900913 (Census Subdivision)](https://riskprofiler.ca/psra_indicators_csd/EPSG_900913)
+* [Features Vector Tiles EPSG:4326 (Settlement Area)](https://riskprofiler.ca/psra_indicators_s/EPSG_4326)
+* [Features Vector Tiles EPSG:900913 (Settlement Area)](https://riskprofiler.ca/psra_indicators_s/EPSG_900913)
 
 # Earthquake Scenarios
 
