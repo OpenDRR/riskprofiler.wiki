@@ -7,3 +7,4 @@
 * Not all numbers are rounded properly/some values are not normalized as they should be
 * Probabilistic Risks - Seismic Risk Index score values not ranging from 0 to 100
 * Probabilistic Risks - census subdivision level missing in some areas
+* After choosing an PSRA indicator, clicking another PSRA indicator from the pop-up doesn't work (link unresponsive) -Static deployment issue
