@@ -5,3 +5,5 @@
 * Difficult to determine what area the data you are viewing belongs to when zoomed out (lack of area label for charts)
 * No means to deselect an area
 * Not all numbers are rounded properly/some values are not normalized as they should be
+* Probabilistic Risks - Seismic Risk Index score values not ranging from 0 to 100
+* Probabilistic Risks - census subdivision level missing in some areas
