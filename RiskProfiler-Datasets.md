@@ -21,10 +21,10 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 CSD Extents (-129.0949439967106, 48.30891568684188, -117.3589501128889, 53.53110877480622) \
 5km Hexgrid Extents (-128.4329230059999, 48.30891568600003, -117.7832968879999, 52.91417684200007)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm4p9_capilano5_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm4p9_capilano5_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm4p9_capilano5_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm4p9_capilano5_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm4p9_capilano5_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm4p9_capilano5_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm4p9_capilano5_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm4p9_capilano5_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm4p9_capilano5_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm4p9_capilano5_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm4p9_capilano5_indicators_csd?lang=en_US)
@@ -48,10 +48,10 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 CSD Extents (-141.0180731580253, 60.00000000710405, -123.7893248352215, 69.64745530351352) \
 5km Hexgrid Extents (-141.0072409259999, 59.95785341100003, -130.6833029029999, 65.15400825600005)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p4_burwashlanding_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p4_burwashlanding_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p4_burwashlanding_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p4_burwashlanding_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p4_burwashlanding_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p4_burwashlanding_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p4_burwashlanding_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p4_burwashlanding_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p4_burwashlanding_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p4_burwashlanding_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p4_burwashlanding_indicators_csd?lang=en_US)
@@ -75,10 +75,10 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 CSD Extents (-129.0949439967106, 48.30891568684188, -118.0460229197708, 53.30903267135562) \
 5km Hexgrid Extents (-128.3499684809999, 48.30891568600003, -118.2332970979999, 52.27909125000008)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm5p3_duncan_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm5p3_duncan_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm5p3_duncan_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm5p3_duncan_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm5p3_duncan_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm5p3_duncan_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm5p3_duncan_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm5p3_duncan_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm5p3_duncan_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm5p3_duncan_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm5p3_duncan_indicators_csd?lang=en_US)
@@ -102,10 +102,10 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 CSD Extents (-86.54942531485392, 42.53884243059241, -65.94908207524423, 55.00064603767294) \
 5km Hexgrid Extents (-81.34994656799994, 42.78244272700004, -65.83327266599996, 50.92231748500006)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p0_montreal_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p0_montreal_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p0_montreal_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p0_montreal_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p0_montreal_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p0_montreal_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p0_montreal_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p0_montreal_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm5p0_montreal_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm5p0_montreal_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm5p0_montreal_indicators_csd?lang=en_US)
@@ -129,10 +129,10 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 CSD Extents (-86.54942531485392, 42.06164244999297, -68.38243594858385, 55.00064603767294) \
 5km Hexgrid Extents (-83.79994770999996, 42.24778041100006, -68.58327394899997, 50.95118501200005)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p5_ottawa_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p5_ottawa_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p5_ottawa_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm5p5_ottawa_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p5_ottawa_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p5_ottawa_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p5_ottawa_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm5p5_ottawa_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm5p5_ottawa_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm5p5_ottawa_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm5p5_ottawa_indicators_csd?lang=en_US)
@@ -156,9 +156,9 @@ Extent (-132.4247727702572, 48.30891568624434, -114.475795596884, 58.50213289213
 CSD Extents (-139.0522010412872, 48.30891568684188, -114.05375826483, 60.00006153221153) \
 5km Hexgrid Extents (-133.1973350179999, 48.30891568600003, -114.0332951399999, 58.60107964600007)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_sim9p0_cascadiainterfacebestfault_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd.zip)
 * [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_sim9p0_cascadiainterfacebestfault_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_s?lang=en_US)
@@ -183,10 +183,10 @@ Extent (-128.4312145637652, 48.30891568624434, -118.0499496202695, 52.1438692690
 CSD Extents (-129.0949439967106, 48.30891568684188, -117.4908738038378, 53.30903267135562) \
 5km Hexgrid Extents (-128.4329230059999, 48.30891568600003, -117.9832969809999, 52.19248866900005)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p3_leechriverfullfault_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p3_leechriverfullfault_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p3_leechriverfullfault_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p3_leechriverfullfault_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p3_leechriverfullfault_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p3_leechriverfullfault_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p3_leechriverfullfault_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p3_leechriverfullfault_indicators_csd?lang=en_US)
@@ -210,10 +210,10 @@ Extent (-128.1932571619549, 48.30891568624434, -117.77207886844, 52.333050281761
 CSD Extents (-129.0949439967106, 48.30891568684188, -117.3589501128889, 53.30903267135562) \
 5km Hexgrid Extents (-128.2999684579999, 48.30891568600003, -117.7332968649999, 52.36569383100004)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_idm7p1_sidney_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_idm7p1_sidney_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_idm7p1_sidney_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_idm7p1_sidney_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_idm7p1_sidney_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_idm7p1_sidney_indicators_csd?lang=en_US)
@@ -237,10 +237,10 @@ Extent (-128.4312145637652, 48.30891568624434, -117.8488971573044, 52.9384673469
 CSD Extents (-129.0949439967106, 48.30891568684188, -117.3589501128889, 53.53110877480622) \
 5km Hexgrid Extents (-128.7150300029999, 48.30891568600003, -117.7832968879999, 52.97191189600004)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_acm7p0_georgiastraitfault_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p0_georgiastraitfault_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p0_georgiastraitfault_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p0_georgiastraitfault_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_acm7p0_georgiastraitfault_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p0_georgiastraitfault_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p0_georgiastraitfault_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p0_georgiastraitfault_indicators_csd?lang=en_US)
@@ -264,10 +264,10 @@ Extent (-83.68507351241767, 42.50576656719492, -68.22419753341977, 50.4259294688
 CSD Extents (-86.54942531485392, 42.47260780141163, -67.44787497495167, 55.00064603767294) \
 5km Hexgrid Extents (-83.69994766299999, 42.49299962500003, -67.33327336599994, 51.70174071200006)
 
-* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_indicators_b.zip)
-* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_indicators_s.zip)
-* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_scm7p5_valdesbois_shakemap.zip)
+* [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm7p5_valdesbois_indicators_b.zip)
+* [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm7p5_valdesbois_indicators_s.zip)
+* [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm7p5_valdesbois_indicators_csd.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_scm7p5_valdesbois_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm7p5_valdesbois_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm7p5_valdesbois_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_scm7p5_valdesbois_indicators_csd?lang=en_US)
