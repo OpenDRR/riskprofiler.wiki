@@ -159,7 +159,7 @@ CSD Extents (-139.0522010412872, 48.30891568684188, -114.05375826483, 60.0000615
 * [GPKG (Building Aggregation)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_b.zip)
 * [GPKG (Settlement Area)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_s.zip)
 * [GPKG (Census Subdivision)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/v1.0/dsra_sim9p0_cascadiainterfacebestfault_indicators_csd.zip)
-* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/download/latest/dsra_sim9p0_cascadiainterfacebestfault_shakemap.zip)
+* [GPKG (Shake Map)](https://github.com/OpenDRR/earthquake-scenarios/releases/latest/download/dsra_sim9p0_cascadiainterfacebestfault_shakemap.zip)
 * [OGC API - Features (Building Aggregation)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_b?lang=en_US)
 * [OGC API - Features (Settlement Area)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_s?lang=en_US)
 * [OGC API - Features (Census Subdivision)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_sim9p0_cascadiainterfacebestfault_indicators_csd?lang=en_US)
