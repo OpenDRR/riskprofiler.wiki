@@ -57,7 +57,7 @@ CSD Extents (-141.0180731580253, 60.00000000710405, -123.7893248352215, 69.64745
 * [OGC API - Features (Shake Map)](https://geo-api.riskprofiler.ca/collections/opendrr_dsra_acm7p4_burwashlanding_shakemap?lang=en_US)
 * [Elasticsearch (Building Aggregation)](https://api.riskprofiler.ca/opendrr_dsra_acm7p4_burwashlanding_indicators_b)
 * [Elasticsearch (Settlement Area)](https://api.riskprofiler.ca/opendrr_dsra_acm7p4_burwashlanding_indicators_s)
-* [Elasticsearch (Census Subdivision)](https://api..riskprofiler.ca/opendrr_dsra_acm7p4_burwashlanding_indicators_csd)
+* [Elasticsearch (Census Subdivision)](https://api.riskprofiler.ca/opendrr_dsra_acm7p4_burwashlanding_indicators_csd)
 * [Elasticsearch (Shake Map)](https://api.riskprofiler.ca/opendrr_dsra_acm7p4_burwashlanding_shakemap)
 * [1km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_acm7p4_burwashlanding_shakemap_hexgrid_1km/EPSG_4326)
 * [5km Hex Grid Vector Tiles EPSG_4326 (Shake Map)](https://riskprofiler.ca/dsra_acm7p4_burwashlanding5_shakemap_hexgrid_5km/EPSG_4326)
