@@ -1,4 +1,27 @@
-## Overview
+## Table of Content
+
+* [Overview of Git Repositories](#overview-of-git-repositories)
+* [Overall Workflow](#overall-workflow)
+* [More details](#more-details)
+    * [Synchronization with HabitatSeven codebase](#synchronization-with-habitatseven-codebase)
+    * [More information on Testing and Deployment](#more-information-on-testing-and-deployment)
+
+## Overview of Git Repositories
+
+HabitatSeven (private repos):
+
+* [phil-evans/h7-riskprofiler](https://github.com/phil-evans/h7-riskprofiler) (main website code)
+    * [phil-evans/framework](https://github.com/phil-evans/framework) (parent framework/theme)
+
+OpenDRR, Geological Survey of Canada (public repos):
+
+* [OpenDRR/riskprofiler](https://github.com/OpenDRR/riskprofiler)
+    * [OpenDRR/h7-riskprofiler](https://github.com/OpenDRR/h7-riskprofiler) (modified mirror of [phil-evans/h7-riskprofiler](https://github.com/phil-evans/))
+        * [OpenDRR/h7-framework](https://github.com/OpenDRR/h7-framework) (mirror of [phil-evans/framework](https://github.com/phil-evans/framework))
+
+## Overall Workflow
+
+(Please right-click and select “Open link in new tab” to follow the links.  Using the middle mouse button may also work.  The usual Ctrl+Click or Command+Click keyboard shortcut may not work.)
 
 ```mermaid
 flowchart TD
@@ -75,4 +98,15 @@ flowchart TD
 
 ## More details
 
-See also [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website) wiki page.
+### Synchronization with HabitatSeven codebase
+
+* HabitatSeven’s "framework" → OpenDRR/h7-framework (automatically synchronized by fast-forwarding)
+    * Almost never fails; check at <https://github.com/OpenDRR/h7-framework/actions>
+* HabitatSeven’s "riskprofiler" → OpenDRR/h7-riskprofiler (automatically synchronized by cherry-picking)
+    * Auto-sync may fail due to merge conflicts, e.g. when HabitatSeven updates `.gitignore` which we NRCan also modified.  (Instructions: TODO)
+    * Check at <https://github.com/OpenDRR/h7-riskprofiler/actions>
+
+### More information on Testing and Deployment
+
+See also [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website).
+(Sorry, probably too much detail; still in draft, to be updated, not yet public as of June 2023.)
