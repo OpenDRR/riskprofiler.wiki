@@ -14,11 +14,11 @@ flowchart TD
         GH-h7rp-in-sync -- No --> GH-sync-h7rp["Run <a href='https://github.com/OpenDRR/h7-riskprofiler/actions/workflows/sync.yml'>“Sync with H7” workflow</a><br/>(GitHub Actions) manually"]
     
         GH-sync-h7rp --> GH-sync-h7rp-succeed{Succeed?}
-        GH-sync-h7rp-succeed -- No --> GH-h7rp-conflict[Check GitHub Actions log,<br/>and resolve merge conflict]
+        GH-sync-h7rp-succeed -- No --> GH-h7rp-conflict["Check <a href='https://github.com/OpenDRR/h7-riskprofiler/actions/workflows/sync.yml'>GitHub Actions log</a>,<br/>Resolve merge conflict<br/>where necessary."]
     end
 
     subgraph Synchronize OpenDRR/riskprofiler
-        GH-h7rp-in-sync -- Yes --> GH-rp[Check OpenDRR/riskprofiler]
+        GH-h7rp-in-sync -- Yes --> GH-rp["Check <a href='https://github.com/OpenDRR/riskprofiler'>OpenDRR/riskprofiler</a>"]
         GH-sync-h7rp-succeed -- Yes --> GH-rp
         GH-h7rp-conflict --> GH-rp
 
@@ -26,12 +26,12 @@ flowchart TD
         GH-rp-in-sync -- No --> GH-sync-rp["Run <a href='https://github.com/OpenDRR/riskprofiler/actions/workflows/sync.yml'>“Sync with H7” workflow</a><br/>(GitHub Actions) manually"]
     
         GH-sync-rp --> GH-sync-rp-succeed{Succeed?}
-        GH-sync-rp-succeed -- No --> GH-rp-conflict[Check GitHub Actions log,<br/>and resolve merge conflict]
+        GH-sync-rp-succeed -- No --> GH-rp-conflict["Check <a href='https://github.com/OpenDRR/riskprofiler/actions/workflows/sync.yml'>GitHub Actions logs</a>,<br/>and resolve merge conflict<br/>where necessary"]
     end
 
-    GetDB --> SanitizeDB["“Sanitize”" database]
+    GetDB --> SanitizeDB["<a href='https://github.com/OpenDRR/confidential/wiki/Sanitizing-RiskProfiler-WordPress-database'>“Sanitize” database</a>"]
     subgraph Prepare database
-        SanitizeDB --> SaveDB[Save as<br>db-backup/riskprofiler_db.sql<br>in local<br>OpenDRR/riskprofiler<br>repository]
+        SanitizeDB --> SaveDB["Save as<br>db-backup/riskprofiler_db.sql<br/>in your local<br/><a href='https://github.com/OpenDRR/riskprofiler'>OpenDRR/riskprofiler</a><br/>repository"]
         SaveDB --> CommitDB[Commit to Git]
         CommitDB --> PushDB[Push to GitHub]
     end
