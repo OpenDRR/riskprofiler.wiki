@@ -1,19 +1,8 @@
 # Welcome to the RiskProfiler wiki!
 
-## RiskProfiler Website Maintenance HOWTO
+## Website Deployment
 
-### Synchronization with HabitatSeven codebase
-
-* HabitatSeven’s "framework" → OpenDRR/h7-framework (automatically synchronized by fast-forwarding)
-    * Almost never fails; check at <https://github.com/OpenDRR/h7-framework/actions>
-* HabitatSeven’s "riskprofiler" → OpenDRR/h7-riskprofiler (automatically synchronized by cherry-picking)
-    * Auto-sync may fail due to merge conflicts, e.g. when HabitatSeven updates `.gitignore` which we NRCan also modified.  (Instructions: TODO)
-    * Check at <https://github.com/OpenDRR/h7-riskprofiler/actions>
-
-### Testing and Deployment
-
-See also [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website).
-(Sorry, still in draft, to be updated, not yet public as of December 2022.)
+Please see [[Deploying RiskProfiler]] to start.
 
 ## Data Sources
 
