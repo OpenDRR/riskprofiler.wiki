@@ -1,6 +1,6 @@
 # Probabilistic Model
 
-Repository: https://github.com/OpenDRR/canada-srm2
+Repository: https://github.com/OpenDRR/seismic-risk-model
 
 * [Feature Vector Tiles EPSG:4326 (Province/Territory)](https://riskprofiler.ca/psra_canada_expected_loss_500yr/EPSG_4326)
 * [Feature Vector Tiles EPSG:900913 (Province/Territory)](https://riskprofiler.ca/psra_canada_expected_loss_500yr/EPSG_900913)
